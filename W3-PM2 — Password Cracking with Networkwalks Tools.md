@@ -1,0 +1,32 @@
+# W3-PM2 — Password Cracking with Networkwalks Tools
+
+## Objective
+
+Recover the password of the supplied `My Locked PDF1 (for NW Tools Lab WK3-PM2).pdf` file using the Networkwalks Hash Calculator and Password Cracker workflow.
+
+## Procedure
+
+1. Select the supplied protected PDF in the Networkwalks Hash Calculator.
+2. Use PDF mode to extract the crackable `$pdf$...` representation.
+3. Save the extracted value as `hash2.txt`.
+4. Submit the hash to the authorized password-recovery step.
+5. Record the recovered candidate.
+6. Validate it by opening the original PDF.
+
+## Finding
+
+The recovered password was:
+
+```text
+password1
+```
+
+The password was independently validated by decrypting the supplied PDF and rendering its first page.
+
+## Evidence
+
+![PM2 Networkwalks evidence](https://private-us-east-1.manuscdn.com/sessionFile/80NuwX0wOLOODW29nHPjrl/sandbox/NgBRwC9o0VEEaOgq7VxHfY-images_1795774825570_na1fn_L2hvbWUvdWJ1bnR1L3dvcmsvYXNzaWdubWVudC9naXRodWItcmVwby9QYXNzd29yZC1DcmFja2luZy13ZWVrLTMtcHJvamVjdC9ldmlkZW5jZS9wbTItbmV0d29ya3dhbGtzLWp0ci1zdHlsZQ.png?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvODBOdXdYMHdPTE9PRFcyOW5IUGpybC9zYW5kYm94L05nQlJ3QzlvMFZFRWFPZ3E3VnhIZlktaW1hZ2VzXzE3OTU3NzQ4MjU1NzBfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwzZHZjbXN2WVhOemFXZHViV1Z1ZEM5bmFYUm9kV0l0Y21Wd2J5OVFZWE56ZDI5eVpDMURjbUZqYTJsdVp5MTNaV1ZyTFRNdGNISnZhbVZqZEM5bGRtbGtaVzVqWlM5d2JUSXRibVYwZDI5eWEzZGhiR3R6TFdwMGNpMXpkSGxzWlEucG5nIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk3MjkyODAwfX19XX0_&Key-Pair-Id=K2QY5QTL8JSY6C&Signature=MEQCIE9aDcAoBNX1oZE1nVXmmZShSH-CZ~4O8ix1IIRetSuUAiA-OzeHTLtiU9QY7Ntp1D45OhSkpV9aNWi-3qYxvGn3YQ__)
+
+![PM2 opened PDF](https://private-us-east-1.manuscdn.com/sessionFile/80NuwX0wOLOODW29nHPjrl/sandbox/NgBRwC9o0VEEaOgq7VxHfY-images_1795774825570_na1fn_L2hvbWUvdWJ1bnR1L3dvcmsvYXNzaWdubWVudC9naXRodWItcmVwby9QYXNzd29yZC1DcmFja2luZy13ZWVrLTMtcHJvamVjdC9ldmlkZW5jZS9wbTItdW5sb2NrZWQtcGFnZQ.png?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvODBOdXdYMHdPTE9PRFcyOW5IUGpybC9zYW5kYm94L05nQlJ3QzlvMFZFRWFPZ3E3VnhIZlktaW1hZ2VzXzE3OTU3NzQ4MjU1NzBfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwzZHZjbXN2WVhOemFXZHViV1Z1ZEM5bmFYUm9kV0l0Y21Wd2J5OVFZWE56ZDI5eVpDMURjbUZqYTJsdVp5MTNaV1ZyTFRNdGNISnZhbVZqZEM5bGRtbGtaVzVqWlM5d2JUSXRkVzVzYjJOclpXUXRjR0ZuWlEucG5nIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk3MjkyODAwfX19XX0_&Key-Pair-Id=K2QY5QTL8JSY6C&Signature=MEUCIQCbHKFgp~4OrkN~3FVg~cUZ2e0OLBElkhvc6rKHJrQWYQIge6~NXc2au1wBuSfv96NtslQHylfYOR9JHbZjH~hIhlk_)
+
+[View the extracted PM2 hash](hashes/pm2-pdf-hash.txt)
